@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" aria-hidden="true">
+  <defs>
+    <radialGradient id="logoDrop3d" cx="34%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#FF9AA6"/>
+      <stop offset="28%" stop-color="#E62E43"/>
+      <stop offset="72%" stop-color="#A80D24"/>
+      <stop offset="100%" stop-color="#590512"/>
+    </radialGradient>
+    <linearGradient id="logoRibbon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF758F" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#C81E32"/>
+      <stop offset="100%" stop-color="#6D071A"/>
+    </linearGradient>
+    <filter id="logoGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#B81D2E" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <!-- Subtle cradling heart silhouette -->
+  <path d="M52 24 C57 18, 67 19, 70 27 C73 35, 65 46, 48 59 C44 62, 39 64, 34 62"
+        fill="none" stroke="url(#logoRibbon)" stroke-width="3.2" stroke-linecap="round" opacity="0.88"/>
+  <!-- Sweeping glossy ring -->
+  <path d="M13 48 C16 62, 36 69, 55 59 C65 54, 68 44, 63 37"
+        fill="none" stroke="url(#logoRibbon)" stroke-width="2.6" stroke-linecap="round" opacity="0.72"/>
+  <!-- 3D Glossy Blood Drop -->
+  <g filter="url(#logoGlow)">
+    <path d="M36 10 C36 10, 17 31, 17 44 C17 55, 25.5 63.5, 36 63.5 C46.5 63.5, 55 55, 55 44 C55 31, 36 10, 36 10 Z"
+          fill="url(#logoDrop3d)"/>
+    <!-- Specular shine -->
+    <ellipse cx="28" cy="36" rx="4.2" ry="9" transform="rotate(-22 28 36)" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="25" cy="27" r="2" fill="#FFFFFF" opacity="0.65"/>
+    <!-- White Medical Cross -->
+    <rect x="33" y="34" width="6" height="19" rx="1.6" fill="#FFFFFF"/>
+    <rect x="26.5" y="40.5" width="19" height="6" rx="1.6" fill="#FFFFFF"/>
+  </g>
+</svg>

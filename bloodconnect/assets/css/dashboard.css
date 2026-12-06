@@ -1,0 +1,115 @@
+/* ==========================================================================
+   BloodConnect Bouira | Medical Staff Dashboard Styles (Consistent Palette)
+   ========================================================================== */
+
+.admin-body {
+  background: #FDF5F7;
+}
+
+.admin-shell {
+  display: grid;
+  grid-template-columns: 1fr;
+  min-height: calc(100vh - 80px);
+}
+
+.admin-sidebar {
+  display: none;
+  background: linear-gradient(180deg, #520413 0%, #7A091E 58%, #3B0611 100%);
+  color: #fff;
+  padding: 1.35rem 1rem;
+  border-inline-end: 1px solid rgba(255, 255, 255, 0.12);
+}
+.admin-sidebar.open {
+  display: block;
+}
+
+.admin-staff-card {
+  background: rgba(255, 255, 255, 0.10);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: var(--hm-radius-sm);
+  padding: 0.95rem;
+  margin-bottom: 1.25rem;
+}
+.admin-staff-card strong { display: block; font-size: 0.95rem; }
+.admin-staff-card small { color: #FFD2DB; display: block; font-size: 0.76rem; }
+
+.admin-menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.3rem;
+}
+.admin-menu a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: 0.68rem 0.9rem;
+  border-radius: var(--hm-radius-sm);
+  color: #FFE8ED;
+  font-weight: 600;
+  font-size: 0.88rem;
+}
+.admin-menu a:hover,
+.admin-menu a.active {
+  background: rgba(255, 255, 255, 0.16);
+  color: #fff;
+  border-inline-start: 3px solid #FF8FA3;
+}
+
+.admin-main {
+  padding: 1.25rem;
+}
+
+.admin-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--hm-border-strong);
+}
+.admin-topbar h1 {
+  margin: 0;
+  font-size: 1.45rem;
+  color: var(--hm-burgundy);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.kpi-card {
+  position: relative;
+  overflow: hidden;
+  border-top: 3px solid var(--hm-coral);
+}
+
+.chart-box {
+  width: 100%;
+  min-height: 245px;
+  position: relative;
+}
+
+.admin-sidebar-toggle { display: inline-flex; }
+
+@media (min-width: 640px) {
+  .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1040px) {
+  .admin-shell { grid-template-columns: 276px minmax(0, 1fr); }
+  .admin-sidebar { display: block; }
+  .admin-sidebar-toggle { display: none; }
+  .admin-main { padding: 1.85rem 2.25rem 3rem; }
+  .kpi-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
